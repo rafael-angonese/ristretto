@@ -9,6 +9,8 @@
 Pomodoro, tasks, kanban, habits, notes, a sketch board and a mini player —
 all offline, no account, nothing ever leaving your machine.
 
+<img src="docs/screenshots/01-workspace.webp" alt="The Ristretto workspace on a new tab: wallpaper, clock and dock" width="860" />
+
 </div>
 
 ---
@@ -25,6 +27,10 @@ all offline, no account, nothing ever leaving your machine.
 | 🎨 | **Draw** | A sketch board — and the same editor on top of *any* website |
 | 📺 | **Mini Player** | Your video links, each in its own window, with 📌 to float it |
 
+<div align="center">
+  <img src="docs/screenshots/02-apps.webp" alt="Focus Timer, Kanban, Notes and Habits open side by side in the workspace" width="860" />
+</div>
+
 ## 🎯 Two ways to use it
 
 **🪟 Icon panel** — click the toolbar icon. Every app opens in its **own browser
@@ -40,6 +46,10 @@ Both share the same data, so your tasks and notes are the same in either one.
 > top** — perfect for keeping the timer in sight while you work on something
 > else.
 
+<div align="center">
+  <img src="docs/screenshots/05-pip.webp" alt="A YouTube video pinned in a floating window on top of a web page" width="860" />
+</div>
+
 ## 🎨 Draw over any page
 
 Hit `Alt+Shift+D` on any website and a drawing layer lights up on top of it.
@@ -53,6 +63,10 @@ hand-drawn look of [roughjs](https://roughjs.com) and
 - 💾 Save the visible area as a PNG, annotations included
 - 🔄 Your scene survives a reload — it's kept per address while the browser is open
 
+<div align="center">
+  <img src="docs/screenshots/03-draw.webp" alt="The drawing toolbar annotating a web page with shapes and freehand marks" width="860" />
+</div>
+
 ## 🧊 Floating dock
 
 An app bar **overlaid on the pages you visit** — horizontal top or bottom,
@@ -63,6 +77,10 @@ back. Right-click gives you a menu, just like a desktop dock.
 
 It's **off by default** — turning it on asks for site access, because the dock
 is drawn inside each page.
+
+<div align="center">
+  <img src="docs/screenshots/04-dock.webp" alt="The floating dock sitting at the bottom of a web page" width="860" />
+</div>
 
 ## 🔒 Privacy
 
