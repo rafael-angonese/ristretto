@@ -1,0 +1,22 @@
+{
+  "appName": {
+    "message": "Ristretto - concentración absoluta",
+    "description": "Nombre de la extensión, en la página de extensiones y en la tienda."
+  },
+  "appDescription": {
+    "message": "Ristretto - concentración absoluta, Suite de productividad.",
+    "description": "Descripción corta de la extensión."
+  },
+  "commandOpenPanel": {
+    "message": "Abrir el panel de Ristretto",
+    "description": "Atajo de teclado del icono de la barra."
+  },
+  "commandFloatPlayer": {
+    "message": "Fijar el vídeo de esta pestaña en una ventana flotante",
+    "description": "Atajo de teclado del picture-in-picture."
+  },
+  "commandToggleDraw": {
+    "message": "Dibujar sobre esta página",
+    "description": "Atajo de teclado de la capa de dibujo."
+  }
+}

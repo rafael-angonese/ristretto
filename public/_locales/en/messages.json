@@ -1,0 +1,22 @@
+{
+  "appName": {
+    "message": "Ristretto - absolute focus",
+    "description": "Extension name, shown in the extensions page and the store listing."
+  },
+  "appDescription": {
+    "message": "Ristretto - absolute focus, Productivity suite.",
+    "description": "Short description of the extension."
+  },
+  "commandOpenPanel": {
+    "message": "Open the Ristretto panel",
+    "description": "Keyboard shortcut for the toolbar icon."
+  },
+  "commandFloatPlayer": {
+    "message": "Pin this tab's video in a floating window",
+    "description": "Keyboard shortcut for picture-in-picture."
+  },
+  "commandToggleDraw": {
+    "message": "Draw over this page",
+    "description": "Keyboard shortcut for the drawing layer."
+  }
+}

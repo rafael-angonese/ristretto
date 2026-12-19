@@ -1,0 +1,9 @@
+node_modules
+dist
+*.zip
+.DS_Store
+.env
+.env.local
+
+# arte da Chrome Web Store (prints, ícone e banners): não vai no bundle
+store

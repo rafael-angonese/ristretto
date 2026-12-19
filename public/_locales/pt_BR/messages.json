@@ -1,0 +1,22 @@
+{
+  "appName": {
+    "message": "Ristretto - foco absoluto",
+    "description": "Nome da extensão, na página de extensões e na listagem da loja."
+  },
+  "appDescription": {
+    "message": "Ristretto - foco absoluto, Suite de produtividade.",
+    "description": "Descrição curta da extensão."
+  },
+  "commandOpenPanel": {
+    "message": "Abrir o painel do Ristretto",
+    "description": "Atalho de teclado do ícone da barra."
+  },
+  "commandFloatPlayer": {
+    "message": "Fixar o vídeo desta aba numa janela flutuante",
+    "description": "Atalho de teclado do picture-in-picture."
+  },
+  "commandToggleDraw": {
+    "message": "Desenhar por cima desta página",
+    "description": "Atalho de teclado da camada de desenho."
+  }
+}

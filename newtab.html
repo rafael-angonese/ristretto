@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- titulo de partida: o `main.tsx` troca pelo traduzido assim que o
+         bundle roda. Em ingles porque e o `default_locale` da extensao -->
+    <title>New tab</title>
+    <link rel="icon" sizes="32x32" href="/icons/icon-32.png" />
+    <link rel="icon" sizes="128x128" href="/icons/icon-128.png" />
+    <!-- evita o flash antes do React montar: o theme-boot define --boot-bg
+         com o fundo da paleta escolhida, e o literal so vale ate ele rodar -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: var(--boot-bg, #09090b);
+      }
+    </style>
+    <!-- aplica modo e paleta antes de qualquer pintura -->
+    <script src="/theme-boot.js"></script>
+    <!-- decide, antes do bundle, o que esta aba mostra -->
+    <script src="/newtab-boot.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
